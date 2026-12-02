@@ -13,7 +13,7 @@ tags:
   - coaching
   - soft-skills
   - mindfulness
-  - workplace
+  - philosophy
 ---
 
 Before a difficult conversation, I chose a quiet room and sat next to the other person rather than across the table. We still disagreed, but by the end I understood their position better, and they understood mine.
@@ -40,7 +40,7 @@ That is what drew me to feng shui. I'm interested in what the room already asks 
 8. [Your Five-Minute Feng Shui Check](#your-five-minute-feng-shui-check)
 9. [Sources and a Note on Evidence](#sources-and-a-note-on-evidence)
 
-## Why pay attention to the room?
+<h2 id="why-pay-attention-to-the-room">Why pay attention to the room?</h2>
 
 Feng shui is a Chinese tradition concerned with the relationship between people, their surroundings, and the movement of *qi*, often translated as vital energy. It has developed over centuries, through different schools and interpretations, drawing on ideas about landscapes, shelter, orientation, balance, yin and yang, and the five phases or elements. A clear historical introduction is Ole Bruun's [*An Introduction to Feng Shui*](https://doi.org/10.1017/CBO9780511800931.005).
 
@@ -52,7 +52,7 @@ Cliff Tan, the designer behind [Dear Modern](https://www.bloomsbury.com/us/feng-
 
 A quiet corner makes it easier to concentrate. A central table gives people somewhere to gather. Both can work, but I wouldn't choose the same spot for a difficult conversation and for a team celebration. That choice is already part of preparing for the work.
 
-## Position Is Power
+<h2 id="position-is-power">Position Is Power</h2>
 
 ### The command position
 
@@ -80,7 +80,7 @@ For a difficult one-to-one conversation, consider a corner of a table or sitting
 
 And don't confuse command with dominance. You can choose a stable, comfortable position while leaving space for other people to lead.
 
-## The Flow of a Room
+<h2 id="the-flow-of-a-room">The Flow of a Room</h2>
 
 ### Start with the paths
 
@@ -108,7 +108,7 @@ Watch the room for five minutes before rearranging anything. Where do people nat
 
 If you can, move focused work away from the main walking path and keep circulation clear. Let collaboration happen where people can gather without interrupting others. In a small room, even shifting a desk, turning a chair, or moving a shelf can give people a better relationship with the space.
 
-## The Energy of a Space
+<h2 id="the-energy-of-a-space">The Energy of a Space</h2>
 
 ### What I mean by energy
 
@@ -144,7 +144,7 @@ Finally, consider nature and material. A view outside, a plant, daylight, or a n
 
 I also try to remember something from Zen practice: creating space is not necessarily adding another calming object. Sometimes it means removing one distraction, allowing a pause, or leaving a surface empty.
 
-## The Room Is Speaking
+<h2 id="the-room-is-speaking">The Room Is Speaking</h2>
 
 ### Words are part of the room
 
@@ -166,7 +166,7 @@ At your next meeting, look at the room from the perspective of someone attending
 
 Keep useful information visible. Take outdated messages down. Put the problem in the centre when you want people to work on the problem together. And if a phrase seems to create the wrong atmosphere, change the phrase rather than asking everyone to ignore it.
 
-## Presence Changes the Room
+<h2 id="presence-changes-the-room">Presence Changes the Room</h2>
 
 ### Your position keeps changing
 
@@ -192,7 +192,7 @@ Try moving to the side when the group should own the discussion. Give people tim
 
 This is where I find my Zen practice helpful. I do not have to occupy every silence. Sometimes being present means making room for someone else.
 
-## One Meeting, Two Experiences
+<h2 id="one-meeting-two-experiences">One Meeting, Two Experiences</h2>
 
 Imagine an architecture team split over a technical choice. They book the first available room. The projector is running, even though there is no presentation yet. Someone takes the head of the table. Two people with different views end up sitting opposite each other. Half the group cannot see the whiteboard clearly. People pass behind the seats nearest the door.
 
@@ -206,7 +206,7 @@ Now imagine making a few small changes before people arrive. The group moves int
 
 Someone may still have a good reason to disagree. That's useful. I want the room to make it easier for the team to work out what that reason is.
 
-## Your Five-Minute Feng Shui Check
+<h2 id="your-five-minute-feng-shui-check">Your Five-Minute Feng Shui Check</h2>
 
 You do not need to be the owner of a building, the person booking the meeting rooms, or an expert in feng shui to experiment with these ideas.
 
@@ -222,7 +222,7 @@ Choose **one** small change, not five. Move a chair. Turn a table. Open a blind.
 
 I still don't know what would have happened if we'd sat opposite each other. I'd make the same choice again. **Before your next difficult conversation, take a look at the room. Can everyone see the problem you're there to solve?**
 
-## Sources and a Note on Evidence
+<h2 id="sources-and-a-note-on-evidence">Sources and a Note on Evidence</h2>
 
 I have drawn on traditional feng shui, the practical work of contemporary practitioners, Zen-influenced approaches to space, and studies of workplaces and behaviour. They are different kinds of sources and do not establish the same kinds of claims. The diagrams illustrate possible situations; they are not experimental results.
 
