@@ -51,7 +51,7 @@ The ship metaphor finally made sense to me when I stopped trying to give every p
 
 In practice that's a shared repository alongside the project repos. The issue records what we asked for. The pull request records what changed. The evidence belongs with the change, where someone can inspect it after the chat is gone. I want a record of whom a decision came from, too. When agents share a GitHub account, the account name can't tell me who wrote a note. We label handoffs with the role and actor. That helps me follow who did what without mistaking an agent's comment for my approval.
 
-![A paper ship sails by moonlight, with a tiny crew gathered around a lamplit chart table.](/assets/images/hoshiport-at-sea.webp)
+![A paper ship sails by moonlight, with a tiny crew gathered around a lamplit chart table.](/assets/images/fleet-at-sea.webp)
 
 At first I thought everything should go through the chief of staff. Then I'd see a preview, know what needed changing and have to relay that correction through someone who wasn't coordinating the work. Now the delivery manager can send me a short clip or a decision on Telegram. I can reply from my phone whenever I have time, and the delivery manager deals with the workers. I don't have to be at my PC or reopen six sessions.
 
