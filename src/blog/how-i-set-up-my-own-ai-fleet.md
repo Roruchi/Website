@@ -51,7 +51,7 @@ By the time I started Hoshiport, I wanted to go back to basics. I needed a place
 
 ## Where Hoshiport comes in
 
-Hoshiport became my mission control and the fleet's shared home base. The same GitHub repo holds the missions, the direction behind them and the architecture decisions we expect agents to work from. The dashboard gives me a view of that work without becoming a second place to edit it. I describe it like this: I set the compass, Luna steers the ship, and Kumo makes sure it sails.
+Hoshiport became my mission control and the fleet's shared home base. The same GitHub repo holds the missions, the direction behind them and the architecture decisions we expect agents to work from. The dashboard gives me a view of that work without becoming a second place to edit it. The ship metaphor finally made sense to me here. I'm the captain: I decide where we're going and when to change course. Hoshiport is the compass, where we record the direction and the decisions that keep us aligned. Luna is the navigator who helps me read our position and work out the next leg. Kumo leads the crew that gets us there.
 
 ### What each role needs
 
