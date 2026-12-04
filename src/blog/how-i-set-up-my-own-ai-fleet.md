@@ -59,9 +59,9 @@ Hoshiport became my mission control and the fleet's shared home base. The same G
 - **Delivery manager.** When I say “take care of the presentation,” someone has to get it built, reviewed and back to me. Kumo does that through Firstmate. She needs a clear outcome, authority to route the work, visibility into each attempt and a way to send decisions back to me.
 - **Workers.** A worker needs the brief, the relevant repository and skills, the tools to do the job and a check that tells us how it went. The brief has to stand on its own because the worker wasn't there for my conversation with Luna.
 
-I have Gemini, Codex, Claude and GitHub Copilot available to me. I don't want to pick one from a menu every time I delegate a task. I want Kumo to choose based on the work and the available capabilities: perhaps Claude Opus for the visual treatment of a deck, or Gemini for a research pass. Those are examples of routing, not rules. A worker also has to be able to access the right sources and produce something we can actually check.
+I have Gemini, Codex, Claude and GitHub Copilot available to me. I don't want to pick one from a menu every time I delegate a task. A visual treatment for a deck, a research pass and a code change call for different capabilities. I want Kumo to choose a route based on the work, what tools and sources the worker can reach, and whether it can produce something we can actually check. As those tools change, I want to be able to change the routing without rewriting the mission.
 
-I also want to know whose judgment I'm reading. When agents share a GitHub account, the account name alone won't tell me whether a note came from Luna or Kumo, or whether I approved anything. We declare the actor and role on handoffs for that reason. An attributed agent comment still isn't my authorization.
+I want to be able to reconstruct who did what from the repository. In a handoff, Luna can record why a mission matters, Kumo can reply as the delivery owner, and a coding worker can attach the change and its checks. Declaring the actor and the role lets strategy and delivery talk to each other without collapsing into one anonymous stream of comments. It also lets me trace a decision back to its source. If they share a GitHub account, the account name alone can't show which agent wrote a note. A declared identity makes the story readable; it doesn't prove who authenticated or what I authorized.
 
 ![The handoff from the second brain to Roel, Luna, Kumo and the coding agents. GitHub keeps the record, and decisions return to Roel.](/assets/images/ai-fleet-handoff.svg)
 
@@ -85,7 +85,7 @@ Her hardest call is knowing when something is ready for me to accept. A render c
 
 A mission and a skill solve different problems. A mission says what should be true when the work is done. A skill describes a method worth reusing. The Hoshiport workpackage skill, for example, turns a rough request into an outcome, a boundary and a way to verify it. I don't want the coding worker to load every skill I own. It needs the ones that help with this mission, plus the relevant project rules and checks. The context can be a short set of references; it doesn't have to be my entire second brain.
 
-Hoshiport's GitHub workspace keeps the shared missions and decisions. The project repos keep the implementation and its tests. Firstmate owns the live work: claims, worker attempts and what happens when something needs to stop or resume. We tried Hermes earlier; moving the delivery role to Firstmate made the distinction useful. Kumo is the role I work with. The runtime can change without turning GitHub into a second task engine.
+Hoshiport's GitHub workspace keeps the shared missions and decisions. The project repos keep the implementation and its tests. Firstmate owns the live work: claims, worker attempts and what happens when something needs to stop or resume. Kumo ran on Hermes earlier, then moved to Firstmate. I want to be able to move again if a different tool fits better. Kumo's delivery responsibility stays put. So do the decisions and work already recorded in GitHub; I shouldn't have to reconstruct either to try another runtime.
 
 I also want to see some kinds of work before we build them. For the proposed SoulSlide Studio editor, the plan was to export a real slice of a level first, then use Lavish to explore the interface on top of that data. That's the point where I want to react to how the editor feels, before we commit to implementing it. Lavish is part of the design handoff in that example, not part of the game runtime. The plan alone doesn't tell us that a prototype shipped.
 
@@ -101,8 +101,10 @@ There are two feedback loops in the setup. Inside delivery, Kumo can use a faile
 
 I only recently added a ChatGPT Dot, also called Luna. By then Hoshiport and Kumo were already there. With the Dot I can talk through a draft, ask for a change, and get on with something else while Luna puts it in a pull request. She can check back on a result later instead of needing me to remember to ask again. This article is one example: I talked through the story with Luna, she asked Kumo for her account of delivery, and the draft is where the two perspectives come back together. Kumo still owns delivery in the fleet. I still decide what gets published.
 
-## What I'd build first today
+## If I were starting again
 
-I'd start with a handoff I keep doing manually. I'd put the relevant decision in the brief, give the worker a clear stopping point and a limit on time and cost, and say what evidence I want back. If it needs my help, it should come back with a decision I can make, rather than a list of everything it tried.
+I'd pick one handoff I keep doing manually. I'd give one worker a brief that can stand on its own: what I want, what it may touch, where it should stop and what evidence I want back. If it needs my help, it should return with a decision I can make. I'd use a GitHub issue and a pull request before building anything around them.
 
-I'm still the one who has to decide whether a level is fun or what I want to teach. Those are the parts I wanted more time for in the first place.
+Once I had several missions in flight and was spending time routing work or chasing the results, I'd look for a delivery orchestrator. [Firstmate](https://github.com/kunchenguid/firstmate) is one option to try; it can coordinate workers in separate worktrees and bring their results back. I'd try it on one real mission with the tools I already have and see whether it removes a handoff. Hermes was an earlier route for me, and the next setup may be different again. I'd keep the mission, the evidence and the decision about who owns the work portable.
+
+Six workers showed me that I could get more work started. What I wanted was to come back and find the one decision that needed me, with enough evidence to make it. I still want to play the level and decide what to teach. Those are the parts I started this for.
