@@ -47,6 +47,22 @@ For Lorebreak, I wanted to know whether the pipeline behind our first episode co
 
 Luna put the next step on the pull request for Kumo: render two consecutive scenes from another episode from a clean checkout, without changing the shared engine. Then check whether assembly catches picture and audio from different versions of the timing plan. That gave us something to test before claiming the pipeline was reusable. It also spared me from reconstructing the conversation for the person doing the work.
 
+## What the fleet actually runs on
+
+A mission and a skill solve different problems. A mission says what should be true when the work is done. A skill describes a method worth reusing. The Hoshiport workpackage skill, for example, turns a rough request into an outcome, a boundary and a way to verify it. I don't want the coding worker to load every skill I own. It needs the ones that help with this mission, plus the relevant project rules and checks. The context can be a short set of references; it doesn't have to be my entire second brain.
+
+Hoshiport's GitHub workspace keeps the shared missions and decisions. The project repos keep the implementation and its tests. Firstmate owns the live work: claims, worker attempts and what happens when something needs to stop or resume. We tried Hermes earlier; moving the delivery role to Firstmate made the distinction useful. Kumo is the role I work with. The runtime can change without turning GitHub into a second task engine.
+
+I also want to see some kinds of work before we build them. For the proposed SoulSlide Studio editor, the plan was to export a real slice of a level first, then use Lavish to explore the interface on top of that data. That's the point where I want to react to how the editor feels, before we commit to implementing it. Lavish is part of the design handoff in that example, not part of the game runtime. The plan alone doesn't tell us that a prototype shipped.
+
+## What I open when I want to know what's going on
+
+Hoshiport Mission Control has a Living World view: projects have their own districts, and you can see workers moving through the fleet. There's also a practical **For Roel today** panel. A card can show why a decision needs me, how long it has been open and which issue or PR to look at. The world gives me a feel for what's happening; the decision panel gives me somewhere to start.
+
+Mission Control is read-only. GitHub keeps the record of shared decisions, and Firstmate owns its live task state. We saw why that matters when decisions already recorded in GitHub still showed up as open cards. The cards reflected live holds in Firstmate. Hiding them in the dashboard would have made it look tidier without resolving the work. Telegram is another way to bring a meaningful result or a decision to me, without expecting me to sit in Mission Control all day.
+
+There are two feedback loops in the setup. Inside delivery, Kumo can use a failed check or review to correct the work. Outside it, Luna and I use the outcome to decide what to try next. I care more about whether the work was accepted or needed rework than how many times a worker reported “done.” And I don't read a remaining subscription quota as an exact cost per mission.
+
 ## The Dot came later
 
 I only recently added a ChatGPT Dot, also called Luna. By then Hoshiport and Kumo were already there. The Dot gives Luna's follow-up work another place to happen: a task can stay open while I'm off doing something else, and I can hear back when there's a result or a decision. I'm still working out which things are worth that kind of follow-up.
