@@ -91,9 +91,13 @@ I also want to see some kinds of work before we build them. For the proposed Sou
 
 ## What I open when I want to know what's going on
 
+Getting the work off my plate uncovered another problem: I didn't know what was waiting for me to review. A dashboard full of running tasks doesn't answer that. I wanted a review view that starts with what needs me, then lets me open the evidence one decision at a time.
+
 The current Hoshiport Mission Control brings back the dashboard idea as a view of the fleet, with Firstmate still owning the work. Its Living World is the part that makes it feel like my setup: projects have their own districts, and you can see workers moving through the fleet. There's also a practical **For Roel today** panel. A card can show why a decision needs me, how long it has been open and which issue or PR to look at. The world gives me a feel for what's happening; the decision panel gives me somewhere to start.
 
 Mission Control is read-only. GitHub keeps the record of shared decisions, and Firstmate owns its live task state. We saw why that matters when decisions already recorded in GitHub still showed up as open cards. The cards reflected live holds in Firstmate. Hiding them in the dashboard would have made it look tidier without resolving the work. When Kumo needs a decision, she can send a short, standalone question on Telegram. My answer comes back into her workflow as a note she can act on. Firstmate keeps pending events in a durable queue so a wait or restart doesn't have to erase the handoff.
+
+Sometimes the fastest evidence is a short preview video. For a dashboard change, I can ask the worker to open the result, walk through the path that changed, and show where it needs my judgment. The clip belongs with the pull request and should say which revision it shows. I can see what changed without starting the app just to find the right screen; I can still open the build when the interaction itself needs testing.
 
 There are two feedback loops in the setup. Inside delivery, Kumo can use a failed check or review to correct the work. Outside it, Luna and I use the outcome to decide what to try next. I care more about whether the work was accepted or needed rework than how many times a worker reported “done.” And I don't read a remaining subscription quota as an exact cost per mission.
 
@@ -101,10 +105,10 @@ There are two feedback loops in the setup. Inside delivery, Kumo can use a faile
 
 I only recently added a ChatGPT Dot, also called Luna. By then Hoshiport and Kumo were already there. With the Dot I can talk through a draft, ask for a change, and get on with something else while Luna puts it in a pull request. She can check back on a result later instead of needing me to remember to ask again. This article is one example: I talked through the story with Luna, she asked Kumo for her account of delivery, and the draft is where the two perspectives come back together. Kumo still owns delivery in the fleet. I still decide what gets published.
 
-## If I were starting again
+## Build the next piece when you need it
 
-I'd pick one handoff I keep doing manually. I'd give one worker a brief that can stand on its own: what I want, what it may touch, where it should stop and what evidence I want back. If it needs my help, it should return with a decision I can make. I'd use a GitHub issue and a pull request before building anything around them.
+My fleet evolved because each version made a new problem visible. With one worker, GitHub and a decent brief were enough. With six, I needed someone to own delivery. Once that worked, I needed a way to see what was waiting for me and enough evidence to review it. I couldn't have designed that whole progression before running the first mission.
 
-Once I had several missions in flight and was spending time routing work or chasing the results, I'd look for a delivery orchestrator. [Firstmate](https://github.com/kunchenguid/firstmate) is one option to try; it can coordinate workers in separate worktrees and bring their results back. I'd try it on one real mission with the tools I already have and see whether it removes a handoff. Hermes was an earlier route for me, and the next setup may be different again. I'd keep the mission, the evidence and the decision about who owns the work portable.
+I'd still start with one handoff I keep doing manually. Write down what I want, what the worker may touch, where it should stop and what I want to see when it comes back. Add an orchestrator when routing work and chasing results becomes a job in itself. [Firstmate](https://github.com/kunchenguid/firstmate) is one option to try on a real mission; Hermes was an earlier route for me. Add a review view when good work starts sitting in a queue because you can't tell what needs you.
 
-Six workers showed me that I could get more work started. What I wanted was to come back and find the one decision that needed me, with enough evidence to make it. I still want to play the level and decide what to teach. Those are the parts I started this for.
+I still want to play the level and decide what to teach. I just don't want to open six sessions to work out where my attention belongs.
