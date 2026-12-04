@@ -5,6 +5,8 @@ date: 2026-12-04
 description: "My AI fleet began with a second brain. Here's how Luna became my chief of staff, where Kumo fits, and what I still do myself."
 status: draft
 pillar: engineering
+cover: "/assets/images/ai-fleet-evolved-cover.webp"
+coverAlt: "An open notebook is connected by a copper line to a crescent compass and three paper sailboats."
 relatedTalks: []
 tags:
   - post
@@ -30,6 +32,10 @@ For a recent engineering talk, that meant turning our discussion into a storyboa
 ## Then the work needed somewhere to go
 
 I describe the division like this: I set the compass, Luna steers the ship, and Kumo makes sure it sails. Kumo coordinates execution through Firstmate. Codex and Claude Code can take scoped implementation work. GitHub is where the mission, branch, pull request and evidence come together.
+
+![A handoff diagram showing the second brain, Roel, Luna, Kumo and the coding agents. GitHub keeps the record, and decisions return to Roel.](/assets/images/ai-fleet-handoff.svg)
+
+*The second brain keeps context; GitHub records agreed work and the evidence it produces. [View the handoff diagram full size](/assets/images/ai-fleet-handoff.svg).*
 
 That setup serves more than SoulSlide and Lorebreak. I use it across the studio site, my own blog, talks, content production and repository maintenance. The evidence looks different for each. A screenshot tells me more about a slide layout than a green build. In SoulSlide I still need to play a level to decide whether it feels right.
 
