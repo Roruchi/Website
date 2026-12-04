@@ -15,37 +15,40 @@ tags:
   - software-engineering
 ---
 
-My AI fleet started with a second brain. I wanted to be able to pick up an idea a week later and remember why it mattered. These days the same setup helps me prepare talks, build games, run a studio and keep several repositories in shape. I didn't design it all upfront. Each new role came out of a handoff I was still doing myself.
+I didn't set out to build an AI fleet. I wanted somewhere to think out loud and a way to come back to an idea without starting from scratch.
 
-## First I wanted somewhere to think
+Take teaching. I told Luna it was something I really wanted to do, then asked her to put it on my Kanban as an opportunity. It's a small example, but the distinction matters to me. I hadn't signed up to give a course or asked an agent to go find clients. I'd figured out that something mattered to me and wanted it somewhere I'd see it again.
 
-My second brain is a mix of Obsidian notes, a Kanban board and conversations with Luna. They do different jobs. A note lets me revisit a choice and the reasoning behind it. The board keeps a commitment visible. In a conversation I can still change my mind. I want to be able to talk through a half-formed idea without it turning into an assignment.
+That was the appeal of a second brain. I use Obsidian for notes I want to return to, Kanban for things I want to keep in view, and conversations with Luna for ideas I'm still forming. If every conversation ended with a list of tasks, I'd stop bringing half-formed ideas to it. I still want to choose when a conversation becomes work.
 
-The useful thing about these records is that I can pick up the thread without relying on a chat remembering everything. When something actually becomes work for another person or agent, I write the decision and the relevant context into the place they'll look for it.
+## From second brain to chief of staff
 
-## Then I needed a chief of staff
+Once I had a place to put things, the harder question was what deserved my attention. A longer list wasn't going to tell me that. I wanted Luna to come back with a question I could actually answer: does this need my judgment, or can someone else take it from here?
 
-Remembering an idea is useful. It doesn't tell me which of twelve open things needs my attention today. That's the role Luna grew into. In ChatGPT I use Luna to think things through; as a Dot, she can follow up on work, keep watch for decisions and turn an agreed direction into a brief. I want her to tell me when I need to choose, and give me enough context to choose well.
+That's what I mean by chief of staff. Luna helps me turn a decision into a brief and comes back when there's something I need to choose. The Dot gives that follow-up a place to happen while I'm doing something else. I can still have a conversation just to see where it goes.
 
-For a recent engineering talk, that meant turning our discussion into a storyboard with a specific visual direction: a single timeline that the deck actually zooms into, instead of slides that say “zoom.” Kumo built the Reveal.js deck. Luna then reviewed the rendered slides and flagged a visual collision on the pull request. My time went into deciding what I wanted to tell the audience.
+Meanwhile, coding agents were getting better at finishing sizeable chunks of work. I'd still take a user story, pass it to an agent, look at the pull request and explain the next step. I could put more work through that setup, but every handoff still needed me. At one point I put it less politely: I was the bottleneck.
 
-## Then the work needed somewhere to go
+## Where Hoshiport comes in
 
-I describe the division like this: I set the compass, Luna steers the ship, and Kumo makes sure it sails. Kumo coordinates execution through Firstmate. Codex and Claude Code can take scoped implementation work. GitHub is where the mission, branch, pull request and evidence come together.
+Hoshiport gave me somewhere to try a different division of work. I describe it like this: I set the compass, Luna steers the ship, and Kumo makes sure it sails.
 
-![A handoff diagram showing the second brain, Roel, Luna, Kumo and the coding agents. GitHub keeps the record, and decisions return to Roel.](/assets/images/ai-fleet-handoff.svg)
+When I choose a direction, Luna can help turn it into a GitHub mission: what should be different when we're done, what's out of scope and how we'll know it worked. Kumo coordinates execution through Firstmate and can hand implementation to a worker such as Codex or Claude Code. The pull request is where the result, the checks and the remaining questions come back together. The brief has to stand on its own because a worker reading the issue wasn't there for my conversation with Luna.
 
-*The second brain keeps context; GitHub records agreed work and the evidence it produces. [View the handoff diagram full size](/assets/images/ai-fleet-handoff.svg).*
+![The handoff from the second brain to Roel, Luna, Kumo and the coding agents. GitHub keeps the record, and decisions return to Roel.](/assets/images/ai-fleet-handoff.svg)
 
-That setup serves more than SoulSlide and Lorebreak. I use it across the studio site, my own blog, talks, content production and repository maintenance. The evidence looks different for each. A screenshot tells me more about a slide layout than a green build. In SoulSlide I still need to play a level to decide whether it feels right.
+*[View the handoff diagram full size](/assets/images/ai-fleet-handoff.svg).*
 
-For Lorebreak, I asked whether the video pipeline behind our first episode could handle a second one. The pilot checks were green, but they hadn't tested different material. Luna put a concrete request on the PR for Kumo: render two consecutive scenes from another episode from a clean checkout, without editing the shared engine. Then check whether assembly rejects picture and audio from different versions of the timing plan. We could agree what would count as evidence before anyone claimed the pipeline was reusable.
+I use that division for more than game development: it also helps with the studio site, my blog, engineering talks and repository maintenance. What counts as evidence depends on the work. For a recent Reveal.js keynote, Kumo built the deck and Luna flagged two overlapping elements in the rendered slides. For a SoulSlide change, I'd rather get a short list of places to playtest so I can judge how the change feels.
 
-## What I'd keep if the products changed
+## What came back instead of another green check
 
-1. **A place for context and a place for commitments.** Keep exploratory notes separate from agreed work. Carry the relevant decision into the mission.
-2. **A bounded mission.** Name the outcome, what's out of scope, what the worker can access and when it should stop. Set a limit on time and cost.
-3. **A handoff with evidence.** Link the change, name the checks and call out what hasn't been verified. Pick evidence that fits the kind of work.
-4. **An escalation with a decision attached.** If the agent needs help, I want to know what it needs decided and why. A queue of items to reread puts me back where I started.
+For Lorebreak, I wanted to know whether the pipeline behind our first episode could carry a second one. The existing checks passed. They hadn't tried different material.
 
-When I add another agent, the question I ask is which handoff will get easier. If the answer is that I'll have one more chat to keep up with, I probably don't need that agent yet.
+Luna put the next step on the pull request for Kumo: render two consecutive scenes from another episode from a clean checkout, without changing the shared engine. Then check whether assembly catches picture and audio from different versions of the timing plan. That gave us something to test before claiming the pipeline was reusable. It also spared me from reconstructing the conversation for the person doing the work.
+
+## What I'd build first today
+
+I'd start with a handoff I keep doing manually. I'd put the relevant decision in the brief, give the worker a clear stopping point and a limit on time and cost, and say what evidence I want back. If it needs my help, it should come back with a decision I can make, rather than a list of everything it tried.
+
+I'm still the one who has to decide whether a level is fun or what I want to teach. Those are the parts I wanted more time for in the first place.
