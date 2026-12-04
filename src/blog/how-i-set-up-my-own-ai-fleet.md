@@ -2,7 +2,7 @@
 title: "How I Set Up My Own AI Fleet"
 slug: "how-i-set-up-my-own-ai-fleet"
 date: 2026-12-04
-description: "How I divide work between Luna, Kumo and coding agents at Hoshiport, with GitHub handoffs, test evidence and clear decision rights."
+description: "How I use Luna, Kumo and coding agents across game development, educational content, websites, talks and repository maintenance."
 status: draft
 pillar: engineering
 relatedTalks: []
@@ -15,6 +15,8 @@ tags:
 
 I started Hoshiport because I wanted to make games. Coding agents helped me get more done, but I was still moving work from one place to the next. I'd take a GitHub issue, explain it to an agent, review the result and explain what needed to happen next. If I stepped away, work could stop at the next handoff.
 
+At first, that mostly meant game development. Now SoulSlide and Lorebreak are two examples of where the fleet helps. I also use it to shape the studio site and my personal blog, prepare technical talks, and keep an eye on pull requests and repository maintenance. A keynote needs a storyboard and a visual review. A game change needs a build and a playtest. What travels between them is the way I hand off the work, not the checklist.
+
 I describe the setup I ended up with like this: I set the compass, Luna steers the ship, and Kumo makes sure it sails. In practice, that means the next person or agent should know what to do without asking me to retell the story.
 
 ## The roles and the products behind them
@@ -26,6 +28,8 @@ I describe the setup I ended up with like this: I set the compass, Luna steers t
 | Orchestrator | Kumo, using Firstmate | Pick up missions, assign scoped work to a worker and bring the result back to GitHub. |
 | Implementation | Codex or Claude Code | Work on the change, run the relevant checks and leave enough evidence for the next person to review it. |
 | Shared record | GitHub | Keep the issue, branch, pull request and review evidence together. |
+
+Take the keynote work. Kumo built a Reveal.js deck from a brief. Luna reviewed the rendered slides and left a comment where two elements visibly collided. I could review the story I wanted to tell without having to diagnose the layout myself. That uses the same basic handoff as a code change, with different evidence.
 
 I want to be able to change the orchestrator or swap a coding agent without renegotiating how the whole team works. That only works if the handoff lives somewhere the next agent can read. A promise buried in a chat doesn't help much when the worker only sees a pull request.
 
