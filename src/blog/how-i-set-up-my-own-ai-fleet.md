@@ -69,8 +69,6 @@ Once delivery had an owner, I needed a view of what was waiting for me. I use a 
 
 A preview video can show me where to look before I open a build. If the question is how a game level feels, I still play it. That's the judgment I wanted to keep doing. I just don't want to spend the first half of a playtest figuring out what changed.
 
-I recently added a ChatGPT Dot as another way to talk to my chief of staff. By then the delivery process was already in place. This article is a small example: I talked through what had happened, the chief of staff gathered the delivery manager's perspective, and I got a draft back in a PR. I still decide what gets published.
-
 ## Add the next piece when you need it
 
 If I were starting again, I'd pick one handoff I already do manually. I'd write down what I want, what the worker may touch and what I want to see when it comes back. With one worker, that might be enough for a long time. I'd add an orchestrator when routing and following up became a job of its own, and a review view when I could no longer tell what was waiting for me.
