@@ -2,7 +2,7 @@
 title: "How My AI Fleet Evolved"
 slug: "how-i-set-up-my-own-ai-fleet"
 date: 2026-12-04
-description: "My AI fleet began with a second brain. Here's how Luna became my chief of staff, where Kumo fits, and what I still do myself."
+description: "From thinking out loud with Luna to running a small AI fleet, and why the hardest part was getting myself out of the handoffs."
 status: draft
 pillar: engineering
 cover: "/assets/images/ai-fleet-evolved-cover.webp"
@@ -25,7 +25,7 @@ That was the appeal of a second brain. I use Obsidian for notes I want to return
 
 Once I had a place to put things, the harder question was what deserved my attention. A longer list wasn't going to tell me that. I wanted Luna to come back with a question I could actually answer: does this need my judgment, or can someone else take it from here?
 
-That's what I mean by chief of staff. Luna helps me turn a decision into a brief and comes back when there's something I need to choose. The Dot gives that follow-up a place to happen while I'm doing something else. I can still have a conversation just to see where it goes.
+That's what I mean by chief of staff. Luna helps me turn a decision into a brief and comes back when there's something I need to choose. That role started in my regular ChatGPT conversations. I can still have a conversation just to see where it goes.
 
 Meanwhile, coding agents were getting better at finishing sizeable chunks of work. I'd still take a user story, pass it to an agent, look at the pull request and explain the next step. I could put more work through that setup, but every handoff still needed me. At one point I put it less politely: I was the bottleneck.
 
@@ -46,6 +46,10 @@ I use that division for more than game development: it also helps with the studi
 For Lorebreak, I wanted to know whether the pipeline behind our first episode could carry a second one. The existing checks passed. They hadn't tried different material.
 
 Luna put the next step on the pull request for Kumo: render two consecutive scenes from another episode from a clean checkout, without changing the shared engine. Then check whether assembly catches picture and audio from different versions of the timing plan. That gave us something to test before claiming the pipeline was reusable. It also spared me from reconstructing the conversation for the person doing the work.
+
+## The Dot came later
+
+I only recently added a ChatGPT Dot, also called Luna. By then Hoshiport and Kumo were already there. The Dot gives Luna's follow-up work another place to happen: a task can stay open while I'm off doing something else, and I can hear back when there's a result or a decision. I'm still working out which things are worth that kind of follow-up.
 
 ## What I'd build first today
 
