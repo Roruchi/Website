@@ -2,7 +2,7 @@
 title: "How My AI Fleet Evolved"
 slug: "how-i-set-up-my-own-ai-fleet"
 date: 2026-12-04
-description: "From thinking out loud with Luna to running a small AI fleet, and why the hardest part was getting myself out of the handoffs."
+description: "Going from one coding agent to six taught me that delegating work is easier than reviewing it. Here is what I changed."
 status: draft
 pillar: engineering
 cover: "/assets/images/ai-fleet-evolved-cover.webp"
@@ -15,82 +15,64 @@ tags:
   - software-engineering
 ---
 
-The first version of my AI fleet was one ChatGPT conversation. I wanted somewhere to think out loud and a way to come back to an idea without starting from scratch.
+The first version of my AI fleet was one ChatGPT conversation. I wanted somewhere to think out loud and a way to come back to an idea without starting from scratch. I wasn't trying to automate my day.
 
-Take teaching. I told Luna it was something I really wanted to do, then asked her to put it on my Kanban as an opportunity. I hadn't asked her to find clients or signed up to give a course. I'd figured out that something mattered to me and wanted it somewhere I'd see it again.
+Take teaching. I told my assistant it was something I really wanted to do, then asked it to put teaching on my Kanban as an opportunity. I hadn't asked it to find clients, and I hadn't committed to giving a course. I just wanted the idea to survive the conversation. I still wanted to decide when it became work.
 
-That was the appeal of a second brain. I keep notes and the reasoning behind decisions in an Obsidian vault backed by a GitHub repo. Kanban keeps commitments in view. In a conversation with Luna I can still change my mind. I want to decide when an idea becomes work.
+I keep that longer-term context in an Obsidian vault backed by GitHub. Notes hold the reasoning behind decisions; the board makes commitments visible. That's what I mean by a second brain. I can pick up a thread later without treating everything I ever said as something I promised to do.
 
-## From one worker to six
+## I could start six jobs. I still had to review six jobs.
 
-The first time I delegated coding work, I gave one Codex worker a task and checked what came back. If the task was unclear, I clarified it. If a change surprised me, I opened the diff. At that scale I could give the brief, decide what's next and do the review myself.
+I started with one Codex worker. I'd give it a task, check the diff and clarify anything that surprised me. At that scale I could write the brief, decide what happened next and review the result myself.
 
-Then I started giving Codex longer, spec-driven missions. Instead of explaining the next step every time, I wrote down the outcome, the constraints and what I expected to see when the work came back. That gave the worker more room, and forced me to distinguish specifying a change from specifying how I'd know it was good enough.
+Then I started giving workers longer assignments with a written spec. I had to describe the outcome, what they could touch and what I expected to see when the work came back. That last bit turned out to be harder than describing the change itself. “Make it better” is easy to say. It doesn't tell a worker what would convince me.
 
-Codex orchestration let me spin up six workers at once. Even when each worker did a reasonable job, I still had six threads of work to reconstruct. I had to figure out how the results fit together, which one needed another attempt, and which one needed me. Starting more work had become easier. Figuring out what to check had become a job of its own.
+Eventually I could run six workers at once. Even when all six did reasonable work, I still had six threads to reconstruct. I had to figure out which changes fit together, which one needed another attempt and which one needed a decision from me. Starting work had got easier. Knowing what to do with the results had become a job of its own.
 
 At one point I put it less politely: I was the bottleneck.
 
-## What I kept from Luna OS
+I tried building an organizing layer around the workers. Then I tried a dashboard. If I could see all six workers but still had to tell each of them what to do next, I was managing six workers with a better screen. What I kept from those experiments was simpler: issues to describe the work, pull requests to inspect the result and repository files to hold decisions that needed to outlast a session.
 
-Luna OS was my first attempt to put an organizing layer around that. It didn't get me out of the follow-up. Luna OS v2 explored using GitHub issues as the inbox, pull requests as the review gate and repository files as memory that could outlast a session. I stopped developing that version, but I kept those ideas. A decision needs somewhere to live when the chat ends, and a result needs somewhere it can be inspected later.
+## Choosing the work and getting it done
 
-I also went through a Mission Control phase. I wanted to see what was running or waiting. But if I could see all six workers and still had to tell each of them what to do next, I was managing six workers with a better screen.
+I eventually needed two different kinds of help. One is figuring out what I want to do. The other is getting something delivered once I've decided.
 
-By the time I started Hoshiport, I wanted to go back to basics: a place to record the mission, a way to inspect what came back and someone other than me to own getting it there.
+My **chief of staff** (Luna) helps with the first. Strategy and chief of staff happen to be roles I give to the same assistant. The vault gives it the long view; calendar and email give it the current one. A note explains why I want to teach more. A workshop on the calendar gives us a reason to decide what I want people to take away this week. We can work that out and turn it into a brief.
 
-## Hoshiport is the ship
+My **delivery manager** (Kumo) picks up after that. When I say “take care of the presentation,” I don't mean “help me think of another outline.” Someone needs to get the draft made, check it against the brief and bring it back in a form I can review. That role needs to know what it can decide, where work is stuck and when to ask me a question.
 
-Hoshiport became the fleet's shared home base. The GitHub repo holds the missions, the direction behind them and the architecture decisions we expect agents to work from. The project repos keep the actual changes and checks. The dashboard gives me a view of the work without becoming a second place to edit it.
+The **workers** do the research, build the slide deck or change the code. They weren't in the conversation where I decided what I wanted. They get the brief, the relevant repository and enough context to do and check the job. A skill is a reusable method for doing part of that work. A browser review needs the project's rules and a way to test it in a browser. It doesn't need my whole second brain.
 
-I'm the captain: I decide where we're going and when to change course. Luna is the navigator. Kumo is the first mate and leads the crew. If work in flight needs to change, I talk to Kumo. She figures out which worker needs to do what.
+![Work moves from shared context and a human decision through the chief of staff, delivery manager and worker. The repository holds the work and its evidence.](/assets/images/ai-fleet-handoff.svg)
 
-Our first idea was that I'd only talk to Luna. She'd pass work to Kumo and bring the result back. It looked tidy until I could see from a preview what needed changing and found myself relaying the correction through Luna. Now Kumo can send a short clip or a decision on Telegram while I'm away from my PC. I can reply when I have time, from my phone, without opening a worker session. Luna is still where I go to talk through what I want to do next.
+## A shared home base, not another worker
+
+The ship metaphor finally made sense to me when I stopped trying to give every part of the system a name. I choose the destination. The navigator helps me work out the route. The first mate directs the crew. The ship is the shared place they work from: it holds the assignments, the direction behind them and the decisions we expect people and agents to refer back to.
+
+In practice that's a shared repository alongside the project repos. The issue records what we asked for. The pull request records what changed. The evidence belongs with the change, where someone can inspect it after the chat is gone. I want a record of whom a decision came from, too. When agents share a GitHub account, the account name can't tell me who wrote a note. We label handoffs with the role and actor. That helps me follow who did what without mistaking an agent's comment for my approval.
 
 ![A paper ship sails by moonlight, with a tiny crew gathered around a lamplit chart table.](/assets/images/hoshiport-at-sea.webp)
 
-### What each role needs
+At first I thought everything should go through the chief of staff. Then I'd see a preview, know what needed changing and have to relay that correction through someone who wasn't coordinating the work. Now the delivery manager can send me a short clip or a decision on Telegram. I can reply from my phone whenever I have time, and the delivery manager deals with the workers. I don't have to be at my PC or reopen six sessions.
 
-- **Chief of staff and strategy.** Luna does both today. A role doesn't have to mean a separate agent. She needs a second brain for the long-term context and connectors like calendar and email for what is happening now. A note explains why I want to teach more; an upcoming workshop tells her why it matters this week. She can help me decide what the audience should take away and turn that into a brief.
-- **Delivery manager.** When I say “take care of the presentation,” someone has to get it built, checked and back to me. Kumo needs authority to route the work, a view of each attempt and a way to return a decision to me. Firstmate owns that live work, including what happens when an attempt stops or resumes.
-- **Workers.** A worker needs the brief, the relevant repository and skills, tools it can actually use and a way to check the result. It wasn't in my conversation with Luna. The brief needs to stand on its own.
+The delivery manager also chooses which worker to use. Research, code and visual work need different tools and access. I used Hermes for that coordination earlier; now I use [Firstmate](https://github.com/kunchenguid/firstmate). The tool can change without rewriting who owns delivery or losing the decisions we've already made.
 
-I have Gemini, Codex, Claude and GitHub Copilot available to me. I don't want to choose between them every time I delegate. A deck, a research pass and a code change need different capabilities. I'd rather have Kumo pick a route based on the job, what the worker can reach and what it can prove. Kumo ran on Hermes earlier, then moved to Firstmate. If we switch again, I want the delivery responsibility and the record of decisions to survive the move.
+## A finished run isn't a finished review
 
-When agents share a GitHub account, the account name can't tell me who wrote a note. We declare the actor and role on handoffs so I can tell what came from Luna, what Kumo decided about delivery and what a worker actually checked. It makes the collaboration traceable without treating an agent's comment as my approval.
+When I asked the delivery manager what changed when she took on the role, she started with the brief. She keeps my words next to her own implementation notes so the worker can tell what I asked for and what she decided about the approach. When it comes back, I want the PR or the preview and one concrete question I can answer. I don't want to read the whole conversation that produced it.
 
-![The handoff from the second brain to Roel, Luna, Kumo and the coding agents. GitHub keeps the record, and decisions return to Roel.](/assets/images/ai-fleet-handoff.svg)
+Her example was a render. It can finish without anyone watching it or listening to it. That's a useful thing to know before I accept it. Likewise, if a worker looks stuck, she checks whether it's still rendering before starting it again.
 
-*[View the handoff diagram full size](/assets/images/ai-fleet-handoff.svg).*
+I saw a version of that with a video pipeline. The first episode passed its pilot checks. That told me we could make one episode. To find out whether we could make another without changing the engine, we needed to render consecutive scenes from different material and check that assembly rejected picture and audio from mismatched timing plans. It was still an open test. The useful part of the review was that I could see what would answer the question.
 
-## What comes back with the work
+Once delivery had an owner, I needed a view of what was waiting for me. I use a read-only dashboard that points to the issue, PR or evidence instead of asking me to update the same work in two places. We once had decisions already recorded in GitHub that still showed up as open cards. The work was still waiting in the orchestration tool. Hiding those cards would have improved the dashboard without unblocking anything.
 
-When I asked Kumo what changed when she took on delivery, she started with the brief. She keeps my words next to her own implementation notes so the worker can tell which part is my intent and which part is her approach. She aims to return a PR or a piece of evidence with one question I can answer, rather than a chat I have to reconstruct.
+A preview video can show me where to look before I open a build. If the question is how a game level feels, I still play it. That's the judgment I wanted to keep doing. I just don't want to spend the first half of a playtest figuring out what changed.
 
-Her hardest call is telling a finished run from something I can accept. A render can finish without anyone watching or listening to it. She calls that out separately. And if a worker looks stuck, she checks whether it's still rendering before restarting it.
+I recently added a ChatGPT Dot as another way to talk to my chief of staff. By then the delivery process was already in place. This article is a small example: I talked through what had happened, the chief of staff gathered the delivery manager's perspective, and I got a draft back in a PR. I still decide what gets published.
 
-For Lorebreak, our first episode passed its pilot checks. I wanted to know whether the same pipeline could handle a second episode. Luna put a concrete request on the PR: render two consecutive scenes from different material without changing the shared engine, and check that assembly rejects picture and audio from different versions of the timing plan. Passing the pilot and knowing the pipeline is reusable are two different things. The review made it clear what would count as evidence for the second.
+## Add the next piece when you need it
 
-A useful skill describes a method you can reuse, not something every worker should load. The workpackage skill helps turn a request into an outcome, a boundary and a way to verify it. A browser review needs the project rules and browser checks, not my entire second brain. For work I want to see before it gets built, a prototype can be the right handoff. The plan for the SoulSlide Studio editor was to export a real slice of a level and then explore the interface in Lavish before committing to the browser editor. That was a proposed design checkpoint, not a feature I can say shipped.
+If I were starting again, I'd pick one handoff I already do manually. I'd write down what I want, what the worker may touch and what I want to see when it comes back. With one worker, that might be enough for a long time. I'd add an orchestrator when routing and following up became a job of its own, and a review view when I could no longer tell what was waiting for me.
 
-## What needs me today?
-
-Once Kumo was coordinating the work, I ran into a different problem: I didn't know what was waiting for me to review. The current Hoshiport Mission Control keeps the Living World, where projects have districts and you can see workers moving through the fleet. The part I need when I'm short on time is **For Roel today**. I can start with one decision and open the issue, PR or evidence from there.
-
-Mission Control is read-only. We saw why that matters when decisions already recorded in GitHub still showed up as open cards. They reflected live holds in Firstmate. Hiding them in the dashboard would have made it look tidier without resolving the work.
-
-A short preview video can make that review faster. On a dashboard change, I can see the affected screen and where Kumo wants my judgment before I start the app myself. If the interaction needs testing, I still open the build. And in SoulSlide I still play the level to decide if it feels better. A report that says “done” doesn't answer either of those questions.
-
-There are two loops I care about. Kumo uses checks and review to correct the work in flight. Luna and I use what came back to decide whether to change direction or try a different kind of mission next time. I care more about what I can accept and what needed rework than how many tasks went green.
-
-## The Dot came later
-
-I only recently added a ChatGPT Dot, also called Luna. By then Hoshiport and Kumo were already there. I can talk through a draft and get on with something else while Luna puts the result in a PR. This article is one example: I talked through the story, Luna asked Kumo for her account of delivery and both perspectives came back into the draft. I still decide what gets published.
-
-## Build the next piece when you need it
-
-My fleet evolved because each version made a new problem visible. With one worker a brief and a PR were enough. With six I needed someone to own delivery. Once that worked I needed a review view and enough evidence to decide what was ready. I couldn't have designed that progression before doing the first job.
-
-I'd start with one handoff I keep doing manually. Write down what I want, what the worker may touch, where it should stop and what I want to see when it comes back. Add an orchestrator when routing work becomes a job in itself. [Firstmate](https://github.com/kunchenguid/firstmate) is one option to try on a real mission; use whatever fits the problem you have. Add a review view when good work starts sitting in a queue because you can't tell what needs you.
-
-As captain I still decide where we're going. I can change course through Kumo instead of opening six worker sessions. That leaves me more time for the parts I wanted to keep doing: playing the level and deciding what to teach.
+Each part of my fleet came from hitting one of those limits. If I'd built the whole thing on day one, I would have spent a lot of time guessing what to put on a dashboard. What I needed from the fleet only became obvious once there was work I couldn't keep in my head.
