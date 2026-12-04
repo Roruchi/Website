@@ -53,6 +53,10 @@ By the time I started Hoshiport, I wanted to go back to basics. I needed a place
 
 Hoshiport became my mission control and the fleet's shared home base. The same GitHub repo holds the missions, the direction behind them and the architecture decisions we expect agents to work from. The dashboard gives me a view of that work without becoming a second place to edit it. Hoshiport is the ship. I'm the captain: I decide where we're going and when to change course. Luna is the navigator; she helps me work out the next leg. Kumo is the first mate and leads the crew. If I need to change something about the work in flight, I talk to Kumo. She figures out which worker needs to do what.
 
+Our first idea was that I'd only talk to Luna. She'd pass the work to Kumo, and Kumo would pass the result back through Luna. It looked tidy. In practice, if Kumo showed me a change and I could already see what needed adjusting, there was little value in relaying that back through a third party.
+
+So we opened a direct line to Kumo on Telegram. If she sends a preview or a decision while I'm away from my PC, I can look at it on my phone and answer when I have time. My reply goes back into her workflow. Luna is still where I go to talk through what I want to do next; I don't need her to relay every correction to work that's already underway. Firstmate keeps pending events in a durable queue so a wait or restart doesn't have to erase the handoff.
+
 ![A paper ship sails by moonlight, with a tiny crew gathered around a lamplit chart table.](/assets/images/hoshiport-at-sea.webp)
 
 ### What each role needs
