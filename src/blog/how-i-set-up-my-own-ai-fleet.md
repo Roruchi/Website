@@ -53,6 +53,8 @@ By the time I started Hoshiport, I wanted to go back to basics. I needed a place
 
 Hoshiport became my mission control and the fleet's shared home base. The same GitHub repo holds the missions, the direction behind them and the architecture decisions we expect agents to work from. The dashboard gives me a view of that work without becoming a second place to edit it. Hoshiport is the ship. I'm the captain: I decide where we're going and when to change course. Luna is the navigator; she helps me work out the next leg. Kumo is the first mate and leads the crew. If I need to change something about the work in flight, I talk to Kumo. She figures out which worker needs to do what.
 
+![A paper ship sails by moonlight, with a tiny crew gathered around a lamplit chart table.](/assets/images/hoshiport-at-sea.webp)
+
 ### What each role needs
 
 - **Chief of staff and strategy.** Luna does both today. Those are two responsibilities, not two agents I had to create. When I say I have a workshop, Luna can help me decide what I want the audience to take away and turn that into a brief. That calls for long-term context and the right connectors.
@@ -113,4 +115,4 @@ My fleet evolved because each version made a new problem visible. With one worke
 
 I'd still start with one handoff I keep doing manually. Write down what I want, what the worker may touch, where it should stop and what I want to see when it comes back. Add an orchestrator when routing work and chasing results becomes a job in itself. [Firstmate](https://github.com/kunchenguid/firstmate) is one option to try on a real mission; Hermes was an earlier route for me. Add a review view when good work starts sitting in a queue because you can't tell what needs you.
 
-I still want to play the level and decide what to teach. I just don't want to open six sessions to work out where my attention belongs.
+As captain, I still decide where we're going. When the work needs to change course, I can go to Kumo instead of opening six worker sessions. That leaves me more time for the work I care about: playing the level and deciding what to teach.
