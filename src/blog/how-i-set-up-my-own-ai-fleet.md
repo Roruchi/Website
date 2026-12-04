@@ -39,13 +39,19 @@ When I choose a direction, Luna can help turn it into a GitHub mission: what sho
 
 *[View the handoff diagram full size](/assets/images/ai-fleet-handoff.svg).*
 
-I use that division for more than game development: it also helps with the studio site, my blog, engineering talks and repository maintenance. What counts as evidence depends on the work. For a recent Reveal.js keynote, Kumo built the deck and Luna flagged two overlapping elements in the rendered slides. For a SoulSlide change, I'd rather get a short list of places to playtest so I can judge how the change feels.
+I use that division for more than game development: it also helps with the studio site, my blog, engineering talks and repository maintenance. What counts as evidence depends on the work. For a recent Reveal.js keynote, Kumo coordinated the build and Luna flagged a slide where two elements overlapped. For a SoulSlide change, I'd rather get a short list of places to playtest so I can judge how the change feels.
 
 ## What came back instead of another green check
 
 For Lorebreak, I wanted to know whether the pipeline behind our first episode could carry a second one. The existing checks passed. They hadn't tried different material.
 
 Luna put the next step on the pull request for Kumo: render two consecutive scenes from another episode from a clean checkout, without changing the shared engine. Then check whether assembly catches picture and audio from different versions of the timing plan. That gave us something to test before claiming the pipeline was reusable. It also spared me from reconstructing the conversation for the person doing the work.
+
+## What Kumo sees from the other side
+
+When I asked Kumo what changed when she took on delivery, she started with the brief. She keeps my wording next to her own implementation notes so the worker can tell which part is my intent and which part is her suggested approach. She aims to return a pull request or a piece of evidence with one question I can answer, rather than a chat I have to reconstruct.
+
+Her hardest call is knowing when something is ready for me to accept. A render can finish without anyone having watched or listened to it. Kumo now calls that out separately. The same attention to evidence matters when a worker looks stuck: she checks whether a long render is still running before interrupting it. Restarting a healthy render would throw away the work we'd already waited for.
 
 ## What the fleet actually runs on
 
@@ -59,7 +65,7 @@ I also want to see some kinds of work before we build them. For the proposed Sou
 
 Hoshiport Mission Control has a Living World view: projects have their own districts, and you can see workers moving through the fleet. There's also a practical **For Roel today** panel. A card can show why a decision needs me, how long it has been open and which issue or PR to look at. The world gives me a feel for what's happening; the decision panel gives me somewhere to start.
 
-Mission Control is read-only. GitHub keeps the record of shared decisions, and Firstmate owns its live task state. We saw why that matters when decisions already recorded in GitHub still showed up as open cards. The cards reflected live holds in Firstmate. Hiding them in the dashboard would have made it look tidier without resolving the work. Telegram is another way to bring a meaningful result or a decision to me, without expecting me to sit in Mission Control all day.
+Mission Control is read-only. GitHub keeps the record of shared decisions, and Firstmate owns its live task state. We saw why that matters when decisions already recorded in GitHub still showed up as open cards. The cards reflected live holds in Firstmate. Hiding them in the dashboard would have made it look tidier without resolving the work. When Kumo needs a decision, she can send a short, standalone question on Telegram. My answer comes back into her workflow as a note she can act on. Firstmate keeps pending events in a durable queue so a wait or restart doesn't have to erase the handoff.
 
 There are two feedback loops in the setup. Inside delivery, Kumo can use a failed check or review to correct the work. Outside it, Luna and I use the outcome to decide what to try next. I care more about whether the work was accepted or needed rework than how many times a worker reported “done.” And I don't read a remaining subscription quota as an exact cost per mission.
 
