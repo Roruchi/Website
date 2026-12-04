@@ -15,7 +15,7 @@ tags:
   - software-engineering
 ---
 
-I didn't set out to build an AI fleet. I wanted somewhere to think out loud and a way to come back to an idea without starting from scratch.
+The first version of my AI fleet was one ChatGPT conversation. There was no fleet, of course. I wanted somewhere to think out loud and a way to come back to an idea without starting from scratch.
 
 Take teaching. I told Luna it was something I really wanted to do, then asked her to put it on my Kanban as an opportunity. It's a small example, but the distinction matters to me. I hadn't signed up to give a course or asked an agent to go find clients. I'd figured out that something mattered to me and wanted it somewhere I'd see it again.
 
@@ -27,7 +27,27 @@ Once I had a place to put things, the harder question was what deserved my atten
 
 That's what I mean by chief of staff. Luna helps me turn a decision into a brief and comes back when there's something I need to choose. That role started in my regular ChatGPT conversations. I can still have a conversation just to see where it goes.
 
-Meanwhile, coding agents were getting better at finishing sizeable chunks of work. I'd still take a user story, pass it to an agent, look at the pull request and explain the next step. I could put more work through that setup, but every handoff still needed me. At one point I put it less politely: I was the bottleneck.
+## One Codex worker was easy to follow
+
+The first time I delegated coding work, the setup was straightforward: I gave one Codex worker a task and checked what came back. I could still hold the whole story in my head. If the task was unclear, I clarified it. If a change surprised me, I opened the diff. At that scale I could be the person giving the brief, the person deciding what to do next, and the person doing the review.
+
+I started giving Codex longer, spec-driven missions. Instead of explaining the next step every time, I could write down the outcome, the constraints and what I expected to see when the work came back. That gave the worker more room, which was useful even before I started running things in parallel. It also exposed the difference between specifying a change and specifying how I would know it was good enough.
+
+## Then I had six workers to check
+
+Codex orchestration let me spin up six workers at once. I could give each one a piece of work, let them make progress and come back to their results. The actual change was that I no longer had one result and one decision in front of me. I had six threads of work to reconstruct. Even if each worker had done a reasonable job, I still had to understand how their outputs fit together and decide which one needed my attention first.
+
+In the one-worker version, checking the work was part of doing the work. With six workers, figuring out what to check became a job of its own. I could make the builders faster and still finish the day with more to look at. At one point I put it less politely: I was the bottleneck.
+
+I wanted someone to own the delivery across those workers. That meant being able to say which result was verified, which needed another attempt, and which couldn't move without a decision from me. Spawning workers had looked like the hard part. Knowing what to do with six answers turned out to matter more.
+
+## Luna OS, take two, and Mission Control
+
+Luna OS was my first attempt to put an organizing layer around that. It didn't work for me as a way out of the follow-up. I went at it again with Luna OS v2. That version explored an operating model built around GitHub: issues as the inbox, pull requests as the review gate, and files in the repo as memory that could outlast a session. I stopped developing that version, but I kept those ideas. A decision needs somewhere to live when the chat ends, and a result needs somewhere it can be inspected later.
+
+I also went through a Mission Control phase. Once work is spread across agents, it makes sense to want one view of what is running or waiting. I still wanted that view, but it couldn't substitute for someone owning the next move. If I could see all six workers and still had to tell each of them what to do next, I was managing six workers with a better screen.
+
+By the time I started Hoshiport, I wanted to go back to basics. I needed a place to record the mission, a way to inspect what came back, and someone other than me to own getting it there. I didn't have to throw everything away. I had to be more selective about what each piece was for.
 
 ## Where Hoshiport comes in
 
@@ -63,7 +83,7 @@ I also want to see some kinds of work before we build them. For the proposed Sou
 
 ## What I open when I want to know what's going on
 
-Hoshiport Mission Control has a Living World view: projects have their own districts, and you can see workers moving through the fleet. There's also a practical **For Roel today** panel. A card can show why a decision needs me, how long it has been open and which issue or PR to look at. The world gives me a feel for what's happening; the decision panel gives me somewhere to start.
+The current Hoshiport Mission Control brings back the dashboard idea as a view of the fleet, with Firstmate still owning the work. Its Living World is the part that makes it feel like my setup: projects have their own districts, and you can see workers moving through the fleet. There's also a practical **For Roel today** panel. A card can show why a decision needs me, how long it has been open and which issue or PR to look at. The world gives me a feel for what's happening; the decision panel gives me somewhere to start.
 
 Mission Control is read-only. GitHub keeps the record of shared decisions, and Firstmate owns its live task state. We saw why that matters when decisions already recorded in GitHub still showed up as open cards. The cards reflected live holds in Firstmate. Hiding them in the dashboard would have made it look tidier without resolving the work. When Kumo needs a decision, she can send a short, standalone question on Telegram. My answer comes back into her workflow as a note she can act on. Firstmate keeps pending events in a durable queue so a wait or restart doesn't have to erase the handoff.
 
