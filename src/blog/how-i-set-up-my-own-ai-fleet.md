@@ -19,13 +19,13 @@ The first version of my AI fleet was one ChatGPT conversation. There was no flee
 
 Take teaching. I told Luna it was something I really wanted to do, then asked her to put it on my Kanban as an opportunity. It's a small example, but the distinction matters to me. I hadn't signed up to give a course or asked an agent to go find clients. I'd figured out that something mattered to me and wanted it somewhere I'd see it again.
 
-That was the appeal of a second brain. I use Obsidian for notes I want to return to, Kanban for things I want to keep in view, and conversations with Luna for ideas I'm still forming. If every conversation ended with a list of tasks, I'd stop bringing half-formed ideas to it. I still want to choose when a conversation becomes work.
+That was the appeal of a second brain. My Obsidian vault lives in a GitHub repository. That's where I keep notes I want to return to, including the reasoning behind decisions. Kanban keeps commitments in view, and conversations with Luna are where I can try out an idea before it belongs in either. If every conversation ended with a list of tasks, I'd stop bringing half-formed ideas to it. I still want to choose when a conversation becomes work.
 
 ## From second brain to chief of staff
 
 Once I had a place to put things, the harder question was what deserved my attention. A longer list wasn't going to tell me that. I wanted Luna to come back with a question I could actually answer: does this need my judgment, or can someone else take it from here?
 
-That's what I mean by chief of staff. Luna helps me turn a decision into a brief and comes back when there's something I need to choose. That role started in my regular ChatGPT conversations. I can still have a conversation just to see where it goes.
+That's what I mean by chief of staff. Luna helps me turn a decision into a brief and comes back when there's something I need to choose. That role started in my regular ChatGPT conversations. I can still have a conversation just to see where it goes. The chief-of-staff role needs both that long-term context and a way to see what's happening now. My calendar and email connectors supply the second part: an old note might explain why I want to teach more; an upcoming workshop tells Luna why it matters this week.
 
 ## One Codex worker was easy to follow
 
@@ -51,9 +51,17 @@ By the time I started Hoshiport, I wanted to go back to basics. I needed a place
 
 ## Where Hoshiport comes in
 
-Hoshiport gave me somewhere to try a different division of work. I describe it like this: I set the compass, Luna steers the ship, and Kumo makes sure it sails.
+Hoshiport became my mission control and the fleet's shared home base. The same GitHub repo holds the missions, the direction behind them and the architecture decisions we expect agents to work from. The dashboard gives me a view of that work without becoming a second place to edit it. I describe it like this: I set the compass, Luna steers the ship, and Kumo makes sure it sails.
 
-When I choose a direction, Luna can help turn it into a GitHub mission: what should be different when we're done, what's out of scope and how we'll know it worked. Kumo coordinates execution through Firstmate and can hand implementation to a worker such as Codex or Claude Code. The pull request is where the result, the checks and the remaining questions come back together. The brief has to stand on its own because a worker reading the issue wasn't there for my conversation with Luna.
+### What each role needs
+
+- **Chief of staff and strategy.** Luna does both today. Those are two responsibilities, not two agents I had to create. When I say I have a workshop, Luna can help me decide what I want the audience to take away and turn that into a brief. That calls for long-term context and the right connectors.
+- **Delivery manager.** When I say “take care of the presentation,” someone has to get it built, reviewed and back to me. Kumo does that through Firstmate. She needs a clear outcome, authority to route the work, visibility into each attempt and a way to send decisions back to me.
+- **Workers.** A worker needs the brief, the relevant repository and skills, the tools to do the job and a check that tells us how it went. The brief has to stand on its own because the worker wasn't there for my conversation with Luna.
+
+I have Gemini, Codex, Claude and GitHub Copilot available to me. I don't want to pick one from a menu every time I delegate a task. I want Kumo to choose based on the work and the available capabilities: perhaps Claude Opus for the visual treatment of a deck, or Gemini for a research pass. Those are examples of routing, not rules. A worker also has to be able to access the right sources and produce something we can actually check.
+
+I also want to know whose judgment I'm reading. When agents share a GitHub account, the account name alone won't tell me whether a note came from Luna or Kumo, or whether I approved anything. We declare the actor and role on handoffs for that reason. An attributed agent comment still isn't my authorization.
 
 ![The handoff from the second brain to Roel, Luna, Kumo and the coding agents. GitHub keeps the record, and decisions return to Roel.](/assets/images/ai-fleet-handoff.svg)
 
@@ -91,7 +99,7 @@ There are two feedback loops in the setup. Inside delivery, Kumo can use a faile
 
 ## The Dot came later
 
-I only recently added a ChatGPT Dot, also called Luna. By then Hoshiport and Kumo were already there. The Dot gives Luna's follow-up work another place to happen: a task can stay open while I'm off doing something else, and I can hear back when there's a result or a decision. I'm still working out which things are worth that kind of follow-up.
+I only recently added a ChatGPT Dot, also called Luna. By then Hoshiport and Kumo were already there. With the Dot I can talk through a draft, ask for a change, and get on with something else while Luna puts it in a pull request. She can check back on a result later instead of needing me to remember to ask again. This article is one example: I talked through the story with Luna, she asked Kumo for her account of delivery, and the draft is where the two perspectives come back together. Kumo still owns delivery in the fleet. I still decide what gets published.
 
 ## What I'd build first today
 
