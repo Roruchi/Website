@@ -1,24 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="740" viewBox="0 0 640 740" role="img" aria-labelledby="title desc">
-<title id="title">How work moves through my AI fleet</title>
-<desc id="desc">The second brain preserves context. The human chooses the direction, the chief of staff scopes the mission, the delivery manager coordinates and the worker executes. The repository stores the mission, pull request and evidence. Decisions return to the human.</desc>
-<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1L6 4L1 7" fill="none" stroke="#f5a46f" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-<rect width="640" height="740" rx="28" fill="#211c38"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="824" viewBox="0 0 600 824" role="img" aria-labelledby="title desc">
+<title id="title">How a mission moves through my AI fleet</title>
+<desc id="desc">I set the goal with the chief of staff in ChatGPT, informed by my Obsidian vault, calendar and email. The chief of staff briefs the delivery manager via a GitHub mission issue. In Firstmate, the delivery manager briefs workers such as Codex, Claude or Gemini. They return a pull request and checks to the delivery manager, who sends me a preview or decision question via Telegram. I reply directly to the delivery manager, who relays changes to workers. GitHub keeps the brief, evidence and decisions.</desc>
+<defs>
+ <marker id="out" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1L6 4L1 7" fill="none" stroke="#f6b185" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></marker>
+ <marker id="back" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M1 1L6 4L1 7" fill="none" stroke="#bcf0da" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="600" height="824" rx="26" fill="#211c38"/>
 <g font-family="system-ui, -apple-system, sans-serif">
-<text x="34" y="46" fill="#f5a46f" font-size="17" font-weight="700" letter-spacing="2">THE HANDOFF</text>
-<text x="34" y="87" fill="#fff3dc" font-size="34" font-weight="700">How the fleet works</text>
-<g stroke="#5d5077" stroke-width="1.5" fill="#302844">
-<rect x="34" y="110" width="462" height="78" rx="12"/><rect x="34" y="212" width="462" height="78" rx="12"/><rect x="34" y="314" width="462" height="78" rx="12"/><rect x="34" y="416" width="462" height="78" rx="12"/><rect x="34" y="518" width="462" height="78" rx="12"/>
+ <text x="32" y="46" fill="#f6b185" font-size="18" font-weight="700" letter-spacing="2">THE COMMUNICATION FLOW</text>
+ <text x="32" y="91" fill="#fff3dc" font-size="38" font-weight="700">A mission, there and back</text>
+ <g fill="#302844" stroke="#6b5b88" stroke-width="1.5">
+  <rect x="32" y="122" width="362" height="86" rx="12"/>
+  <rect x="32" y="259" width="362" height="109" rx="12"/>
+  <rect x="32" y="419" width="362" height="86" rx="12"/>
+  <rect x="32" y="575" width="362" height="116" rx="12"/>
+ </g>
+ <g fill="#fff3dc" font-size="29" font-weight="700">
+  <text x="52" y="158">Me · project owner</text>
+  <text x="52" y="295">Chief of staff</text>
+  <text x="52" y="455">Delivery manager</text>
+  <text x="52" y="611">Workers</text>
+ </g>
+ <g fill="#e1d3f0" font-size="24">
+  <text x="52" y="188">Set the goal, accept the result</text>
+  <text x="52" y="326">ChatGPT · Obsidian</text>
+  <text x="52" y="351" font-size="21">Calendar and email for context</text>
+  <text x="52" y="485">Firstmate · route and review</text>
+  <text x="52" y="644">Codex · Claude · Gemini</text>
+  <text x="52" y="672" font-size="21">Examples · research, build, test</text>
+ </g>
+ <g fill="none" stroke="#f6b185" stroke-width="2.8" marker-end="url(#out)">
+  <path d="M74 210v43"/><path d="M74 370v43"/><path d="M74 507v62"/>
+ </g>
+ <g fill="#f6b185" font-size="23" font-weight="600">
+  <text x="101" y="242">Goal + constraints</text>
+  <text x="101" y="402">Mission · GitHub issue</text>
+  <text x="101" y="537">Worker brief</text>
+ </g>
+ <g fill="none" stroke="#bcf0da" stroke-width="2.8" stroke-dasharray="7 6" marker-end="url(#back)">
+  <path d="M365 573v-62"/>
+  <path d="M394 174h163v285H400" marker-start="url(#back)"/>
+ </g>
+ <g fill="#bcf0da" font-size="23" font-weight="600">
+  <text x="177" y="564">PR + checks</text>
+  <text x="414" y="283">Telegram</text>
+ </g>
+ <g fill="#e1d3f0" font-size="22">
+  <text x="414" y="316">Preview or</text>
+  <text x="414" y="342">question ↑</text>
+  <text x="414" y="382">Decision or</text>
+  <text x="414" y="408">feedback ↓</text>
+ </g>
+ <rect x="32" y="724" width="536" height="70" rx="12" fill="#eee2ff"/>
+ <g fill="#211c38">
+  <text x="52" y="752" font-size="23" font-weight="700">GitHub · the shared record</text>
+  <text x="52" y="780" font-size="22">Mission, PR, evidence and decisions</text>
+ </g>
 </g>
-<rect x="34" y="638" width="572" height="76" rx="12" fill="#eee2ff"/>
-<g fill="#fff3dc" font-weight="700" font-size="26">
-<text x="57" y="141">Second brain</text><text x="57" y="243">Human</text><text x="57" y="345">Chief of staff</text><text x="57" y="447">Delivery manager</text><text x="57" y="549">Worker</text>
-</g>
-<g fill="#e1d3f0" font-size="22">
-<text x="57" y="170">Notes, commitments and conversations</text><text x="57" y="272">Chooses the direction</text><text x="57" y="374">Clarifies the goal and writes a brief</text><text x="57" y="476">Routes work and follows up</text><text x="57" y="578">Does the work and runs the checks</text>
-</g>
-<g fill="#211c38"><text x="57" y="670" font-weight="700" font-size="26">Shared repository</text><text x="57" y="698" font-size="22">Mission, pull request and evidence</text></g>
-<g fill="none" stroke="#f5a46f" stroke-width="2.8" marker-end="url(#arrow)">
-<path d="M265 189v18"/><path d="M265 291v18"/><path d="M265 393v18"/><path d="M265 495v18"/><path d="M265 597v35"/><path d="M556 636V251h-54" stroke-dasharray="7 7"/>
-</g>
-<text x="580" y="544" transform="rotate(-90 580 544)" fill="#f5a46f" font-size="20" font-weight="600">Decisions return to the human</text>
-</g></svg>
+</svg>
