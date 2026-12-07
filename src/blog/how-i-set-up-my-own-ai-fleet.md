@@ -43,7 +43,7 @@ My **delivery manager** (Kumo) picks up after that. When I say “take care of t
 
 The **workers** do the research, build the slide deck or change the code. They weren't in the conversation where I decided what I wanted. They get the brief, the relevant repository and enough context to do and check the job. A skill is a reusable method for doing part of that work. A browser review needs the project's rules and a way to test it in a browser. It doesn't need my whole second brain.
 
-![Work moves from shared context and a human decision through the chief of staff, delivery manager and worker. The repository holds the work and its evidence.](/assets/images/ai-fleet-handoff.svg)
+![I set the goal with the chief of staff in ChatGPT, drawing on Obsidian, calendar and email. A GitHub mission goes to the delivery manager in Firstmate, who briefs workers such as Codex, Claude or Gemini. Workers return a PR and checks. The delivery manager sends me a preview or question in Telegram and I reply directly. GitHub keeps the mission, evidence and decisions.](/assets/images/ai-fleet-handoff.svg)
 
 ## A shared home base, not another worker
 
