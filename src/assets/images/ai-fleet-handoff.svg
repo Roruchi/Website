@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="970" viewBox="0 0 600 970" role="img" aria-labelledby="title desc">
+<title id="title">How a mission moves through my AI fleet</title>
+<desc id="desc">I set the direction with the chief of staff in ChatGPT, informed by my Obsidian vault, calendar and email. The chief of staff brings opportunities and trade-offs back to me. Once I choose what to do, the chief of staff posts the brief in a shared GitHub mission inbox and can read status there. The delivery manager uses Firstmate as the orchestrator to pick up missions and write progress or questions back to that inbox, and briefs workers such as Codex, Claude or Gemini. They return a pull request and checks to the delivery manager, who sends me a preview or decision question via Telegram. I reply directly to the delivery manager, who relays changes to workers. GitHub keeps the brief, evidence and decisions.</desc>
+<defs>
+ <marker id="out" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1L6 4L1 7" fill="none" stroke="#f6b185" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></marker>
+ <marker id="back" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M1 1L6 4L1 7" fill="none" stroke="#bcf0da" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="600" height="970" rx="26" fill="#211c38"/>
+<g font-family="system-ui, -apple-system, sans-serif">
+ <text x="32" y="46" fill="#f6b185" font-size="18" font-weight="700" letter-spacing="2">THE COMMUNICATION FLOW</text>
+ <text x="32" y="91" fill="#fff3dc" font-size="38" font-weight="700">A mission, there and back</text>
+ <g fill="#302844" stroke="#6b5b88" stroke-width="1.5">
+  <rect x="32" y="122" width="362" height="86" rx="12"/>
+  <rect x="32" y="259" width="362" height="109" rx="12"/>
+   <rect x="32" y="419" width="362" height="92" rx="12" fill="#483249" stroke="#f6b185"/>
+  <rect x="32" y="565" width="362" height="86" rx="12"/>
+  <rect x="32" y="721" width="362" height="116" rx="12"/>
+ </g>
+ <g fill="#fff3dc" font-size="29" font-weight="700">
+  <text x="52" y="158">Me · project owner</text>
+  <text x="52" y="295">Chief of staff</text>
+  <text x="52" y="455">Shared mission inbox</text>
+  <text x="52" y="601">Delivery manager</text>
+  <text x="52" y="757">Workers</text>
+ </g>
+ <g fill="#e1d3f0" font-size="24">
+  <text x="52" y="188">Set the goal, accept the result</text>
+  <text x="52" y="326">ChatGPT · Obsidian</text>
+  <text x="52" y="351" font-size="21">Calendar and email for context</text>
+  <text x="52" y="485">GitHub Issues · two-way</text>
+  <text x="52" y="631">Firstmate · orchestrator</text>
+  <text x="52" y="790">Codex · Claude · Gemini</text>
+  <text x="52" y="818" font-size="21">Examples · research, build, test</text>
+ </g>
+ <g fill="none" stroke="#f6b185" stroke-width="2.8" marker-end="url(#out)">
+  <path d="M74 210v43"/><path d="M74 370v43"/><path d="M74 653v62"/>
+ </g>
+ <g fill="#f6b185" font-size="23" font-weight="600">
+  <text x="101" y="241" font-size="21">Direction</text>
+  <text x="101" y="402" font-size="21">Agreed mission</text>
+  <text x="101" y="683">Worker brief</text>
+ </g>
+ <g fill="none" stroke="#bcf0da" stroke-width="2.8" stroke-dasharray="7 6" marker-end="url(#back)">
+  <path d="M375 257v-43"/>
+  <path d="M365 417v-43"/>
+  <path d="M74 559v-42" marker-start="url(#back)"/>
+  <path d="M365 719v-62"/>
+  <path d="M394 174h163v431H400" marker-start="url(#back)"/>
+ </g>
+ <g fill="#bcf0da" font-size="23" font-weight="600">
+  <text x="206" y="229" font-size="20">Opportunities</text>
+  <text x="206" y="250" font-size="20">&amp; trade-offs</text>
+  <text x="291" y="402" font-size="21">Status</text>
+  <text x="101" y="545" font-size="21">Pick up · post updates</text>
+  <text x="177" y="710">PR + checks</text>
+  <text x="414" y="283">Telegram</text>
+ </g>
+ <g fill="#e1d3f0" font-size="22">
+  <text x="414" y="316">Preview or</text>
+  <text x="414" y="342">question ↑</text>
+  <text x="414" y="382">Decision or</text>
+  <text x="414" y="408">feedback ↓</text>
+ </g>
+ <rect x="32" y="870" width="536" height="70" rx="12" fill="#eee2ff"/>
+ <g fill="#211c38">
+  <text x="52" y="898" font-size="23" font-weight="700">GitHub · the shared record</text>
+  <text x="52" y="926" font-size="22">Mission, PR, evidence and decisions</text>
+ </g>
+</g>
+</svg>
