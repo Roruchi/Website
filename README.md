@@ -2,6 +2,8 @@
 
 Static Eleventy site for [roelvanbergen.nl](https://roelvanbergen.nl).
 
+For local commands, use the Node.js version configured in the [deployment workflow](.github/workflows/deploy.yml) and install dependencies with `npm ci`.
+
 ## Content Workflow
 
 Markdown is the source of truth:

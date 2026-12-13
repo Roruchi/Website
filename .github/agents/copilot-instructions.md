@@ -4,7 +4,7 @@ Auto-generated from all feature plans. Last updated: 2026-03-23
 
 ## Active Technologies
 
-- JavaScript on Node.js 20.x (GitHub Actions runtime and local CLI execution) + Existing Node toolchain, GitHub Actions runtime, platform APIs (Medium, LinkedIn), AI text generation provider for LinkedIn short post (001-publish-blog-crosspost)
+- See [the crosspost plan's technical context](../../specs/001-publish-blog-crosspost/plan.md#technical-context) for the technology context.
 
 ## Project Structure
 
@@ -16,15 +16,15 @@ tests/
 
 ## Commands
 
-npm test; npm run lint
+See [README validation and publishing guidance](../../README.md#validation-and-publishing).
 
 ## Code Style
 
-JavaScript on Node.js 20.x (GitHub Actions runtime and local CLI execution): Follow standard conventions
+JavaScript: Follow standard conventions
 
 ## Recent Changes
 
-- 001-publish-blog-crosspost: Added JavaScript on Node.js 20.x (GitHub Actions runtime and local CLI execution) + Existing Node toolchain, GitHub Actions runtime, platform APIs (Medium, LinkedIn), AI text generation provider for LinkedIn short post
+- 001-publish-blog-crosspost: See [the implementation plan](../../specs/001-publish-blog-crosspost/plan.md).
 
 <!-- MANUAL ADDITIONS START -->
 <!-- MANUAL ADDITIONS END -->

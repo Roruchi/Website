@@ -1,7 +1,7 @@
 # Quickstart: Manual Blog Crossposting
 
 ## 1. Preconditions
-- Node.js 20 or newer with dependencies installed: `npm ci`
+- Follow the [README setup guidance](../../README.md) for Node.js and dependency installation.
 - Site builds successfully: `npm run build`
 - A blog markdown source exists under `src/blog/`
 - Target article meets the [workflow contract's eligibility rules](contracts/crosspost-workflow-contract.md#eligibility-rules-contract)
