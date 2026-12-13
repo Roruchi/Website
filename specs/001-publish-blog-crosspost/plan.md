@@ -11,7 +11,7 @@ Add an automated post-publish distribution step that runs after successful GitHu
 
 ## Technical Context
 
-**Language/Version**: JavaScript on Node.js 20.x (GitHub Actions runtime and local CLI execution)  
+**Language/Version**: JavaScript on Node.js; see the [deployment pipeline](../../architecture.md#deployment-pipeline) for the current CI runtime.\
 **Primary Dependencies**: Existing Node toolchain, GitHub Actions runtime, platform APIs (Medium, LinkedIn), AI text generation provider for LinkedIn short post  
 **Storage**: File-based inputs (`src/blog/*.md`) and file-based publication ledger (`.github/crosspost-ledger.json`)  
 **Testing**: `npm run build`, local dry-run CLI invocation, manual GitHub Actions run verification, checklist validation in `TESTING.md`  
