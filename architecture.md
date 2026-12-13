@@ -20,13 +20,13 @@ The repository also includes a **lightweight content and speaking workflow**. Ar
 |---|---|---|
 | Static Site Generator | [Eleventy](https://www.11ty.dev/) | ^2.0.1 |
 | CSS Framework | [Tailwind CSS](https://tailwindcss.com/) | ^3.4.0 |
-| Typography Plugin | [@tailwindcss/typography](https://tailwindcss.com/docs/typography-plugin) | ^0.5.10 |
-| CSS Processing | [PostCSS](https://postcss.org/) + [Autoprefixer](https://github.com/postcss/autoprefixer) | ^8 / ^10 |
+| Typography Plugin | [@tailwindcss/typography](https://tailwindcss.com/docs/typography-plugin) | ^0.5.20 |
+| CSS Processing | [PostCSS](https://postcss.org/) + [Autoprefixer](https://github.com/postcss/autoprefixer) | ^8.5.32 / ^10.6.2 |
 | Templating | [Nunjucks](https://mozilla.github.io/nunjucks/) (.njk) | bundled with Eleventy |
 | Content | Markdown (.md) with YAML front matter | — |
 | Date/Time | [Luxon](https://moment.github.io/luxon/) | ^3.4.4 |
-| Search | [Pagefind](https://pagefind.app/) | ^1.4.0 |
-| Browser Automation | [Playwright](https://playwright.dev/) | ^1.54.1 |
+| Search | [Pagefind](https://pagefind.app/) | ^1.6.0 |
+| Browser Automation | [Playwright](https://playwright.dev/) | ^1.65.0 |
 | Front Matter Parsing | [gray-matter](https://github.com/jonschlinkert/gray-matter) | ^4.0.3 |
 | Source Date YAML Schema | [js-yaml](https://github.com/nodeca/js-yaml) | ^5.5.0 |
 | Hosting | GitHub Pages | — |
