@@ -1,7 +1,7 @@
 # Phase 0 Research: Post-Publish Blog Crossposting
 
 ## Decision 1: Trigger crossposting from deploy workflow after successful Pages deployment
-- Decision: Add crosspost invocation as a post-deploy step in `.github/workflows/deploy.yml` after `actions/deploy-pages@v4` succeeds.
+- Decision: Add crosspost invocation as a post-deploy step after the Pages deployment step in [the deployment workflow](../../.github/workflows/deploy.yml) succeeds.
 - Rationale: This guarantees external publication happens only after the website is actually published, directly satisfying the post-publish gating requirement.
 - Alternatives considered: Trigger from `npm run build` (too early, pre-deploy), manual-only execution (not automatic), scheduled follow-up workflow (added latency and complexity).
 

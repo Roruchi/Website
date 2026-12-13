@@ -79,7 +79,7 @@ specs/001-publish-blog-crosspost/
 
 ## Phase 0: Research Plan
 
-1. Confirm post-deployment hook point in `.github/workflows/deploy.yml` after `deploy-pages@v4` success.
+1. Confirm post-deployment hook point after the Pages deployment step in [the deployment workflow](../../.github/workflows/deploy.yml) succeeds.
 2. Confirm minimal draft-gating extraction strategy from markdown frontmatter.
 3. Define multi-target orchestration pattern for partial failure tolerance and run summaries.
 4. Define secure secret handling and AI generation behavior for LinkedIn shortpost.
