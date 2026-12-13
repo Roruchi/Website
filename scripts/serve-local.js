@@ -16,7 +16,7 @@ const commands = [
     "--watch",
   ],
   [
-    path.join(root, "node_modules", "@11ty", "eleventy", "cmd.js"),
+    path.join(root, "node_modules", "@11ty", "eleventy", "cmd.cjs"),
     "--serve",
   ],
 ];
