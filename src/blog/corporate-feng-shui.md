@@ -11,7 +11,6 @@ tags:
   - coaching
   - soft-skills
   - mindfulness
-  - workplace
 ---
 
 A while ago, I was preparing for a difficult conversation. We already had different opinions, and I expected those differences to surface as soon as we sat down.
