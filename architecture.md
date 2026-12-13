@@ -31,7 +31,7 @@ The repository also includes a **lightweight content and speaking workflow**. Ar
 | Source Date YAML Schema | [js-yaml](https://github.com/nodeca/js-yaml) | ^5.5.0 |
 | Hosting | GitHub Pages | — |
 | CI/CD | GitHub Actions | — |
-| Image Processing | [@11ty/eleventy-img](https://www.11ty.dev/docs/plugins/image/) | ^7.1.1 |
+| Image Processing | [@11ty/eleventy-img](https://www.11ty.dev/docs/plugins/image/) | See [package.json](./package.json) |
 | Diagrams | [Mermaid.js](https://mermaid.js.org/) (CDN, client-side) | ^11 |
 
 ---
@@ -182,7 +182,7 @@ Push to main
     ↓
 GitHub Actions: build job
     ├── Checkout code
-    ├── Setup Node.js 22
+    ├── Setup Node.js (version configured in deploy.yml)
     ├── npm ci
     ├── npm run build
     └── Upload _site/ as Pages artifact
