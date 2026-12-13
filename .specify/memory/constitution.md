@@ -71,8 +71,8 @@ attributes.
 
 ## Technical Constraints
 
-The canonical stack is Eleventy 2.x + Nunjucks templates + Tailwind CSS v3 +
-Pagefind. Changes MUST preserve:
+The canonical stack is documented in [architecture.md](../../architecture.md#technology-stack).
+Changes MUST preserve:
 - `src/assets/input.css` as Tailwind source and committed `src/assets/style.css`
 	as served output.
 - GitHub Pages deployment compatibility through static `_site/` artifacts.
