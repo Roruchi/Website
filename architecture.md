@@ -18,7 +18,7 @@ The repository also includes a **lightweight content and speaking workflow**. Ar
 
 | Layer | Technology | Version |
 |---|---|---|
-| Static Site Generator | [Eleventy](https://www.11ty.dev/) | ^2.0.1 |
+| Static Site Generator | [Eleventy](https://www.11ty.dev/) | ^3.1.8 |
 | CSS Framework | [Tailwind CSS](https://tailwindcss.com/) | ^3.4.0 |
 | Typography Plugin | [@tailwindcss/typography](https://tailwindcss.com/docs/typography-plugin) | ^0.5.10 |
 | CSS Processing | [PostCSS](https://postcss.org/) + [Autoprefixer](https://github.com/postcss/autoprefixer) | ^8 / ^10 |
