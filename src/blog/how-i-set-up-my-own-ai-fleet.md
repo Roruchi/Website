@@ -38,6 +38,8 @@ The **workers** do the research, build the slide deck or change the code. They w
 
 ![I set the goal with the chief of staff in ChatGPT, drawing on Obsidian, calendar and email. The chief of staff brings opportunities and trade-offs back to me. Once I choose what to do, the chief of staff puts the brief in a shared mission inbox in GitHub Issues and can follow the status there. The delivery manager uses Firstmate to pick up missions, post updates or questions back and brief workers such as Codex, Claude or Gemini. Workers return a PR and checks. The delivery manager sends me a preview or question in Telegram and I reply directly. GitHub keeps the mission, evidence and decisions.](/assets/images/ai-fleet-handoff.svg)
 
+The first version of this diagram showed an arrow from me to the chief of staff, but none coming back. I asked for a return arrow because I want to hear what’s worth doing and what I’d be trading off before I commit to a mission.
+
 ## What lives in the shared home base
 
 The home base is a repository the agents share. It holds the mission inbox, the decisions that apply across projects and pointers to the repos where the work happens. The code stays in the project repo. The mission links to the PR, preview or checks I need to decide what happens next. That means the next agent can pick up a mission without asking me to reconstruct the chat that started it.
