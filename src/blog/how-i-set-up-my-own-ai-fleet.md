@@ -14,22 +14,15 @@ tags:
   - ai-agent
   - software-engineering
 ---
+I could start six coding agents at once. Even when all six did reasonable work, I still had six threads to reconstruct. I had to figure out which changes fit together, which one needed another attempt and which one needed a decision from me. Starting work had got easier. Knowing what to do with the results had become a job of its own.
 
-The first version of my AI fleet was one ChatGPT conversation. I wanted somewhere to think out loud and a way to come back to an idea without starting from scratch. I wasn't trying to automate my day.
+## How it started
 
-Take teaching. I told my assistant it was something I really wanted to do, then asked it to put teaching on my Kanban as an opportunity. I hadn't asked it to find clients, and I hadn't committed to giving a course. I just wanted the idea to survive the conversation. I still wanted to decide when it became work.
+The first version of my fleet was a ChatGPT conversation I used as an interactive journal. I could think out loud, talk an idea through and return to it later without starting from scratch. I now keep the decisions and the reasons behind them in an Obsidian vault backed by GitHub. My Kanban board holds the work I actually intend to do.
 
-I keep that longer-term context in an Obsidian vault backed by GitHub. Notes hold the reasoning behind decisions; the board makes commitments visible. That's what I mean by a second brain. I can pick up a thread later without treating everything I ever said as something I promised to do.
+Then I started giving one Codex worker small tasks. I'd check the diff and clarify anything that surprised me. When those tasks grew into longer assignments, I started writing down what I wanted, what the worker could touch and what I needed to see when the work came back. That last bit turned out to be harder than describing the change itself. “Make it better” is easy to say. It doesn't tell a worker what would convince me.
 
-## I could start six jobs. I still had to review six jobs.
-
-I started with one Codex worker. I'd give it a task, check the diff and clarify anything that surprised me. At that scale I could write the brief, decide what happened next and review the result myself.
-
-Then I started giving workers longer assignments with a written spec. I had to describe the outcome, what they could touch and what I expected to see when the work came back. That last bit turned out to be harder than describing the change itself. “Make it better” is easy to say. It doesn't tell a worker what would convince me.
-
-Eventually I could run six workers at once. Even when all six did reasonable work, I still had six threads to reconstruct. I had to figure out which changes fit together, which one needed another attempt and which one needed a decision from me. Starting work had got easier. Knowing what to do with the results had become a job of its own.
-
-At one point I put it less politely: I was the bottleneck.
+Once I had six workers, I was spending enough time putting their results back into context that I could no longer manage the whole process in my head.
 
 I tried building an organizing layer around the workers. Then I tried a dashboard. If I could see all six workers but still had to tell each of them what to do next, I was managing six workers with a better screen. What I kept from those experiments was simpler: issues to describe the work, pull requests to inspect the result and repository files to hold decisions that needed to outlast a session.
 
@@ -37,7 +30,7 @@ I tried building an organizing layer around the workers. Then I tried a dashboar
 
 I eventually needed two different kinds of help. One is figuring out what I want to do. The other is getting something delivered once I've decided.
 
-My **chief of staff** (Luna) helps with the first. Strategy and chief of staff happen to be roles I give to the same assistant. The vault gives it the long view; calendar and email give it the current one. A note explains why I want to teach more. A workshop on the calendar gives us a reason to decide what I want people to take away this week. We can work that out and turn it into a brief.
+My **chief of staff** (Luna) helps with the first. Strategy and chief of staff happen to be roles I give to the same assistant. The vault gives it the long view; calendar and email give it the current one. My next goal is to work as a solution architect close to the engineers implementing the design. Keeping that in the vault gives us something to come back to when I weigh a new assignment or decide what to learn next.
 
 My **delivery manager** (Kumo) picks up after that. When I say “take care of the presentation,” I don't mean “help me think of another outline.” Someone needs to get the draft made, check it against the brief and bring it back in a form I can review. That role needs to know what it can decide, where work is stuck and when to ask me a question.
 
@@ -45,11 +38,13 @@ The **workers** do the research, build the slide deck or change the code. They w
 
 ![I set the goal with the chief of staff in ChatGPT, drawing on Obsidian, calendar and email. The chief of staff brings opportunities and trade-offs back to me. Once I choose what to do, the chief of staff puts the brief in a shared mission inbox in GitHub Issues and can follow the status there. The delivery manager uses Firstmate to pick up missions, post updates or questions back and brief workers such as Codex, Claude or Gemini. Workers return a PR and checks. The delivery manager sends me a preview or question in Telegram and I reply directly. GitHub keeps the mission, evidence and decisions.](/assets/images/ai-fleet-handoff.svg)
 
-## A shared home base, not another worker
+## What lives in the shared home base
 
-The ship metaphor finally made sense to me when I stopped trying to give every part of the system a name. I choose the destination. The navigator helps me work out the route. The first mate directs the crew. The ship is the shared place they work from: it holds the assignments, the direction behind them and the decisions we expect people and agents to refer back to.
+The home base is a repository the agents share. It holds the mission inbox, the decisions that apply across projects and pointers to the repos where the work happens. The code stays in the project repo. The mission links to the PR, preview or checks I need to decide what happens next. That means the next agent can pick up a mission without asking me to reconstruct the chat that started it.
 
-In practice that's a shared repository alongside the project repos. The issue records what we asked for. The pull request records what changed. The evidence belongs with the change, where someone can inspect it after the chat is gone. I want a record of whom a decision came from, too. When agents share a GitHub account, the account name can't tell me who wrote a note. We label handoffs with the role and actor. That helps me follow who did what without mistaking an agent's comment for my approval.
+[Matt Pocock's Home Repo video](https://www.youtube.com/watch?v=hWe-j78vNpc) shows a similar starting point: a shared repo for agent instructions, skills and links to other repos. In my setup it's also where a brief goes from the chief of staff to the delivery manager and where a decision comes back. We record who made each handoff because several agents can show up under the same GitHub account. An agent recording a decision still doesn't make it my approval.
+
+I think of it as the ship. I choose the destination, the navigator helps me find a route, and the first mate coordinates the crew. The shared repo is where they can all see the same chart.
 
 ![A paper ship sails by moonlight, with a tiny crew gathered around a lamplit chart table.](/assets/images/fleet-at-sea.webp)
 
@@ -57,20 +52,18 @@ At first I thought everything should go through the chief of staff. Then I'd see
 
 The delivery manager also chooses which worker to use. Research, code and visual work need different tools and access. I used Hermes for that coordination earlier; now I use [Firstmate](https://github.com/kunchenguid/firstmate). The tool can change without rewriting who owns delivery or losing the decisions we've already made.
 
-## A finished run isn't a finished review
+## Design the handoff so I can review it
 
-When I asked the delivery manager what changed when she took on the role, she started with the brief. She keeps my words next to her own implementation notes so the worker can tell what I asked for and what she decided about the approach. When it comes back, I want the PR or the preview and one concrete question I can answer. I don't want to read the whole conversation that produced it.
+I used to get a pull request and have to work out what to open, build or look at before I could give useful feedback. Now I decide what I want to see at two points: when the plan is ready and when there's something working to try.
 
-Her example was a render. It can finish without anyone watching it or listening to it. That's a useful thing to know before I accept it. Likewise, if a worker looks stuck, she checks whether it's still rendering before starting it again.
+For a visual change, the delivery manager can show me a proposed flow as a short video or an HTML mockup before a worker builds it. With [Lavish](https://github.com/kunchenguid/lavish-axi), I can annotate the HTML where the plan needs to change. If something is already confusing in the mockup, I'd rather point at it there than wait for an implementation.
 
-I saw a version of that with a video pipeline. The first episode passed its pilot checks. That told me we could make one episode. To find out whether we could make another without changing the engine, we needed to render consecutive scenes from different material and check that assembly rejected picture and audio from mismatched timing plans. It was still an open test. The useful part of the review was that I could see what would answer the question.
+After the build, I ask for a short demo of what changed, the evidence behind it and the decision I'm being asked to make. A clip can show me whether a sequence reads clearly without my having to build the project. If the question is how a game level feels at speed, I still play it. The demo gets me to the right part of the level. I open the diff when the decision is about the implementation.
 
-Once delivery had an owner, I needed a view of what was waiting for me. I use a read-only dashboard that points to the issue, PR or evidence instead of asking me to update the same work in two places. We once had decisions already recorded in GitHub that still showed up as open cards. The work was still waiting in the orchestration tool. Hiding those cards would have improved the dashboard without unblocking anything.
+Once delivery had an owner, I needed a view of what was waiting for me. I use a read-only dashboard that points to the issue, PR or evidence instead of asking anyone to update the same work in two places. We once had decisions already recorded in GitHub that still showed up as open cards because the work was waiting in the orchestration tool. Hiding those cards would have improved the dashboard without unblocking anything.
 
-A preview video can show me where to look before I open a build. If the question is how a game level feels, I still play it. That's the judgment I wanted to keep doing. I just don't want to spend the first half of a playtest figuring out what changed.
+## Start with one handoff
 
-## Add the next piece when you need it
+If I were starting again, I'd skip the architecture diagram and give one worker a real task. I'd write down what it can touch and ask for the smallest thing that would let me judge the result. I'd add an orchestrator once passing work around took enough of my time to justify one, and a review view once I started missing decisions.
 
-If I were starting again, I'd pick one handoff I already do manually. I'd write down what I want, what the worker may touch and what I want to see when it comes back. With one worker, that might be enough for a long time. I'd add an orchestrator when routing and following up became a job of its own, and a review view when I could no longer tell what was waiting for me.
-
-Each part of my fleet came from hitting one of those limits. If I'd built the whole thing on day one, I would have spent a lot of time guessing what to put on a dashboard. What I needed from the fleet only became obvious once there was work I couldn't keep in my head.
+Try it on your next change: before the worker starts, write one sentence describing what you want to see when it comes back. If a thirty-second demo would answer your question, ask for that up front.
